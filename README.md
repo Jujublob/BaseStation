@@ -13,6 +13,10 @@ BaseStation est un prototype de jeu 3D libre dans un entrepôt de recherche. La 
 - Extérieur avec lanceur de fusée amateur, ravitaillement et animation de lancement.
 - Agrandissement réversible de la pièce courante avec `R`.
 
+## Tester sans terminal
+
+Ouvrir `BaseStation.html` directement dans Chrome. Ce fichier contient le jeu, le CSS et le JavaScript dans un seul document : aucun `npm install`, serveur ou dossier `assets` n’est nécessaire. Il faut un navigateur avec WebGL. Le fonctionnement sur Chromebook reste à valider sur l’appareil.
+
 ## Lancer en local
 
 Prérequis : Node.js 22 ou plus récent et npm.
