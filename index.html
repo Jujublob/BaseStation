@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08111d" />
+    <title>BaseStation — Entrepôt libre</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main id="game" aria-label="BaseStation, jeu 3D"></main>
+    <section id="hud" aria-live="polite">
+      <div class="brand">BASE<span>STATION</span><small>ENTREPÔT LIBRE</small></div>
+      <div class="status-card">
+        <span class="status-label">POSITION</span>
+        <strong id="location">Hall central</strong>
+        <span id="coords">0, 0, 0</span>
+      </div>
+      <div class="status-card compact">
+        <span class="status-label">SESSION</span>
+        <strong id="session-status">Exploration libre</strong>
+        <span id="session-detail">Aucun objectif obligatoire</span>
+      </div>
+    </section>
+    <div id="crosshair" aria-hidden="true">+</div>
+    <div id="prompt" role="status"></div>
+    <div id="toast" role="status"></div>
+    <aside id="controls">
+      <strong>Contrôles</strong>
+      <span><kbd>Z</kbd><kbd>Q</kbd><kbd>S</kbd><kbd>D</kbd> se déplacer</span>
+      <span><kbd>Souris</kbd> regarder</span>
+      <span><kbd>E</kbd> utiliser / activer</span>
+      <span><kbd>R</kbd> agrandir la pièce</span>
+      <span><kbd>Échap</kbd> libérer la souris</span>
+    </aside>
+    <section id="start-screen" class="overlay">
+      <div class="start-card">
+        <p class="eyebrow">UN LIEU POUR EXPÉRIMENTER</p>
+        <h1>BaseStation</h1>
+        <p>Explore un entrepôt de recherche modulable. Chimie, ingénierie, biologie, calcul et fusée : fais ce que tu veux, quand tu veux.</p>
+        <button id="start-button" type="button">Entrer dans la station</button>
+        <small>Clavier et souris recommandés · WebGL · aucun compte requis</small>
+      </div>
+    </section>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
